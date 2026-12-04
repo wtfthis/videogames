@@ -1,0 +1,15 @@
+C:\Users\agocs.janos2\source\repos\videogames\videogames\bin\Debug\net10.0\videogames.exe
+C:\Users\agocs.janos2\source\repos\videogames\videogames\bin\Debug\net10.0\videogames.deps.json
+C:\Users\agocs.janos2\source\repos\videogames\videogames\bin\Debug\net10.0\videogames.runtimeconfig.json
+C:\Users\agocs.janos2\source\repos\videogames\videogames\bin\Debug\net10.0\videogames.dll
+C:\Users\agocs.janos2\source\repos\videogames\videogames\bin\Debug\net10.0\videogames.pdb
+C:\Users\agocs.janos2\source\repos\videogames\videogames\obj\Debug\net10.0\videogames.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\agocs.janos2\source\repos\videogames\videogames\obj\Debug\net10.0\videogames.AssemblyInfoInputs.cache
+C:\Users\agocs.janos2\source\repos\videogames\videogames\obj\Debug\net10.0\videogames.AssemblyInfo.cs
+C:\Users\agocs.janos2\source\repos\videogames\videogames\obj\Debug\net10.0\videogames.csproj.CoreCompileInputs.cache
+C:\Users\agocs.janos2\source\repos\videogames\videogames\obj\Debug\net10.0\videogames.dll
+C:\Users\agocs.janos2\source\repos\videogames\videogames\obj\Debug\net10.0\refint\videogames.dll
+C:\Users\agocs.janos2\source\repos\videogames\videogames\obj\Debug\net10.0\videogames.pdb
+C:\Users\agocs.janos2\source\repos\videogames\videogames\obj\Debug\net10.0\videogames.genruntimeconfig.cache
+C:\Users\agocs.janos2\source\repos\videogames\videogames\obj\Debug\net10.0\ref\videogames.dll
+C:\Users\agocs.janos2\source\repos\videogames\videogames\obj\Debug\net10.0\videogames.csproj.Up2Date
